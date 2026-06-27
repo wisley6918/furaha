@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Benny Walia Arts</title>
+</head>
+<body>
+    <h1>Benny Walia Arts</h1>
+    <p>Welcome to my art gallery.</p>
+
+    <img src="b1.jpeg" width="300">
+
+    <p>Artwork 1</p>
+</body>
+</html>
